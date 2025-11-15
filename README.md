@@ -2,17 +2,28 @@
 I am a student at the University of Michigan with a sustained interest in software development and technology. I've been programming for more than half a decade, with a focus on modern web technologies. I'm currently working on [a better way to manage version control with git](https://creekbed.dev/), and am searching for professional opportunities. 
 
 ## Previous Work + Contributions
-<div align="center">
-  <a href="https://example.com" target="_blank" style="display:inline-block; width:30%; height:150px; overflow:hidden; vertical-align:top;">
-    <img src="https://camo.githubusercontent.com/658ae01bbb69eb9149675626156fbbf62af006a48263aa6aa0ec47b9ab6d43fb/68747470733a2f2f692e696d6775722e636f6d2f696857326255452e706e67" style="width:30%; height:150px; object-fit:cover;" alt="Shapez" />
-  </a>
-  <a href="https://example.com" target="_blank" style="display:inline-block; width:30%; height:150px; overflow:hidden; vertical-align:top;">
-    <img src="https://github.com/user-attachments/assets/0010cfd9-5d81-4a84-861b-343527aad44d" style="width:30%; height:150px; object-fit:cover;" alt="Bagel ECS" />
-  </a>
-  <a href="https://example.com" target="_blank" style="display:block; width:30%; height:150px; overflow:hidden; vertical-align:top;">
-    <img src="https://github.com/Bagel03/drivegame2024/blob/garbage/src/assets/favicon.png?raw=true" style="width:30%; object-fit:contain; overflow:hidden" alt="DRIVE 2024" />
-  </a>
-</div>
+<table style="width:100%">
+  <tr>
+    <td align="center" style="width:30%">
+      <a href="https://github.com/tobspr-games/shapez.io" target="_blank">
+        <img src="https://camo.githubusercontent.com/658ae01bbb69eb9149675626156fbbf62af006a48263aa6aa0ec47b9ab6d43fb/68747470733a2f2f692e696d6775722e636f6d2f696857326255452e706e67" height="200px" alt="Shapez" />
+      </a>
+      <strong>Shapez</strong>
+    </td>
+    <td align="center" style="width:30%">
+      <a href="https://bagel03.github.io/BagelECS/" target="_blank">
+        <img src="https://github.com/user-attachments/assets/27b0de7f-2ee7-42c4-891e-b081b637525c" height="200px" alt="BagelECS" />
+      </a>
+      <strong>BagelECS</strong>
+    </td>
+    <td align="center" style="width:30%">
+      <a href="https://github.com/Bagel03/drivegame2024" target="_blank">
+        <img src="https://github.com/user-attachments/assets/b1b34706-ccda-4aa1-b677-39b4584ace95" height="170px" alt="DRIVE 2024" />
+      </a>
+      <strong>2024 CC Drive Game</strong>
+    </td>
+  </tr>
+</table>
 
 <!--
 **EdBadel/EdBadel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
