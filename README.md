@@ -5,9 +5,9 @@ I am a student at the University of Michigan with a sustained interest in softwa
 <table style="width:100%">
   <tr>
     <td align="center" style="width:30%">
-      <a href="https://github.com/tobspr-games/shapez.io" target="_blank">
-        <img src="https://camo.githubusercontent.com/658ae01bbb69eb9149675626156fbbf62af006a48263aa6aa0ec47b9ab6d43fb/68747470733a2f2f692e696d6775722e636f6d2f696857326255452e706e67" height="200px" alt="Shapez" />
-        <strong>Shapez</strong>
+      <a href="https://github.com/EdBadel/Llatos" target="_blank">
+        <img  height="200px" alt="Llatos Logo" src="https://github.com/user-attachments/assets/f564b820-29a3-4eab-adad-5b78309a427d" />
+        <strong>Llatos Nonplanar Slicer</strong>
       </a>
     </td>
     <td align="center" style="width:30%">
@@ -25,9 +25,9 @@ I am a student at the University of Michigan with a sustained interest in softwa
   </tr>
   <tr>
     <td align="center" style="width:30%">
-      <a href="https://github.com/EdBadel/Llatos" target="_blank">
-        <img  height="200px" alt="Llatos Logo" src="https://github.com/user-attachments/assets/f564b820-29a3-4eab-adad-5b78309a427d" />
-        <strong>Llatos Nonplanar Slicer</strong>
+      <a href="https://github.com/tobspr-games/shapez.io" target="_blank">
+        <img src="https://camo.githubusercontent.com/658ae01bbb69eb9149675626156fbbf62af006a48263aa6aa0ec47b9ab6d43fb/68747470733a2f2f692e696d6775722e636f6d2f696857326255452e706e67" height="200px" alt="Shapez" />
+        <strong>Shapez</strong>
       </a>
     </td>
   </tr>
