@@ -52,7 +52,7 @@ Here are some ideas to get you started:
 
 # Technical skills
 ### Languages 
-[![My Skills](https://skillicons.dev/icons?i=rust,cpp,js,ts,python)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=rust,cpp,c,js,ts,python)](https://skillicons.dev)
 ### Web Technologies
 [![My Skills](https://skillicons.dev/icons?i=react,tailwind,nextjs,threejs,wasm,vite,tauri,electron)](https://skillicons.dev)
 ### Infra & Tooling
